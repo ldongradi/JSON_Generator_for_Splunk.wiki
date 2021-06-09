@@ -7,18 +7,17 @@ The JSON Generator for Splunk is installed by default with permissions set to
 1. Click on Apps, JSON Generator for Splunk
 1. Choose Options
 1. Clic Submit
-The options proposed in the form include :
 
-2*  different output formats: JSON or log like
-* 2 different date format: strptime (%Y/%m/%d %H:%M:%S) or epoch timestamp
+### Options
+* 2 different output formats: `JSON` or `log like`
+* 2 different date format: `%Y/%m/%d %H:%M:%S` or `epoch` timestamp
 * Customizable IP addresses for the first and last octet
-* Simulated activity reduction for weekends and night hours
-* Weighted lists of problems, severity, categories ...
-* JSON format with arrays or key-value pairs, each of which being removed or added with check boxes
-* Environment fields : category, city, domain, ip
-* Identity fields : firstname, lastname, origin, username
-* Transaction fields : pid, ref, score, custom 
-* firstnames, lastnames, usernames and city come from static csv lookup tables. 
+* Simulated activity reduction for `weekends` and `night hours`
+* Weighted lists of `problems`, `severity`, `categories` ...
+* JSON format with **arrays** or **key-value pairs**, each of which being removed or added with check boxes
+* Environment fields : _category_, _city_, _domain_, _ip_
+* **Identity fields** : _firstname_, _lastname_, _origin_, _username_
+* **Transaction fields** : _pid_, _ref_, _score_, _custom_ 
 
 ## Use as a search string
 1. On the bottom right of the dahsboard, clic the magnifying lense : `save as a report to call with | savedsearch ...`
