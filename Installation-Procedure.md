@@ -1,4 +1,4 @@
-# Procedure
+# Installation
 Download the unique `json_generator.spl` package file from github.
 
 On the Search Head, as an admin :
@@ -22,8 +22,13 @@ On the Search Head, as an admin :
 
 Then restart the Search Head
 
-## Upgrade Procedure
+## Upgrade
 Follow the Installation procedure with a newer version of the application.
 
 From the GUI, check the box `Upgrade App` before selecting `Upload`
 
+## Uninstallation
+* From CLI:
+> run the command : splunk remove app json_generator
+
+> restart the Search Head
