@@ -6,6 +6,8 @@ JSON Generator for Splunk can create events on the fly from an interactive dashb
 ## Overview
 Presented as a single dashboard, this app allows for generating an immediate 50 000 events in a customized format.
 
+Static lists of firstnames, lastnames, usernames and cities are stored as csv lookup tables. 
+
 
 ## Supported Environment
 Developed on a Splunk 8.1 standalone server, this application is compatible with Splunk 7.x and Splunk 8.x
